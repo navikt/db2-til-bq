@@ -242,6 +242,11 @@ tables:
       col_data_type: STRING
       description: Navn/beskrivelse på faggruppe
       max_length: 50
+
+    - name: kode_resk_oppdrag
+      col_data_type: STRING
+      description: Oppdragskode i UR. Flere faggrupper kan være knyttet til samme oppdragskode.
+      max_length: 7
   
     - name: tidspkt_reg
       col_data_type: DATETIME
