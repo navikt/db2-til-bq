@@ -170,3 +170,22 @@ tables:
       description: Oppdragsnavnet som tilhører oppdrag kode, eks 'Gravferdsstønad' for kode 'GS'.
       mode: required
       max_length: 50
+
+- name: v_tjen_uttrekk
+  table_type: dim
+  description: Oversikt over uttrekkskoder, kan brukes i kombinasjon med kontoplan for å utlede ytelse.
+  cols:
+    - name: kode_uttrekk
+      col_data_type: string
+      description: Kode for uttrekk.
+      max_length: 20
+      mode: required
+
+    - name: beskrivelse
+      col_data_type: string
+      description: Navn/beskrivelse på uttrekkskode.
+      max_length: 50
+
+    - name: tidspkt_reg
+      col_data_type: DATETIME
+      description: Tidspunktet for når raden er lastet inn i tabellen.
